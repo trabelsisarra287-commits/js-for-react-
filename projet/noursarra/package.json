@@ -1,0 +1,19 @@
+{
+  "name": "voltrak",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run build && node server.js",
+    "build": "sass src/styles.scss styles.css --no-source-map && esbuild src/App.jsx --bundle --outfile=app.js --format=iife --platform=browser",
+    "preview": "node server.js"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "leaflet": "^1.9.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}
