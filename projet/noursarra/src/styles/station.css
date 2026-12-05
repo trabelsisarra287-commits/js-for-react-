@@ -1,0 +1,10 @@
+.station-empty {
+  margin: 0;
+  color: #8d9aa1;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.station-details {
+  overflow-wrap: anywhere;
+}

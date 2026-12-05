@@ -1,0 +1,175 @@
+.management-form {
+  margin-bottom: 18px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e8edf0;
+  border-radius: 10px;
+}
+
+.form-heading,
+.section-toolbar,
+.form-actions,
+.row-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-heading,
+.section-toolbar {
+  justify-content: space-between;
+}
+
+.form-heading h3,
+.section-toolbar h3 {
+  margin: 0;
+  font: 700 14px "Manrope", sans-serif;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.management-form label {
+  display: grid;
+  gap: 7px;
+  color: #526371;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.management-form input,
+.management-form select {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #e1e7ea;
+  border-radius: 7px;
+  background: #fff;
+}
+
+.form-actions {
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.primary-button,
+.secondary-button {
+  border: 0;
+  border-radius: 7px;
+  padding: 10px 13px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.primary-button {
+  background: #101d2b;
+  color: #fff;
+}
+
+.primary-button:hover {
+  background: #24394c;
+}
+
+.secondary-button {
+  border: 1px solid #e1e7ea;
+  background: #fff;
+  color: #526371;
+}
+
+.text-button {
+  border: 0;
+  padding: 5px;
+  background: transparent;
+  color: #527b2e;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.danger-text {
+  color: #c55d5d;
+}
+
+.form-error {
+  margin: 8px 0;
+  color: #b44848;
+  font-size: 12px;
+}
+
+.profile-form {
+  display: grid;
+  gap: 16px;
+  max-width: 560px;
+}
+
+.profile-form h3 {
+  margin: 0;
+}
+
+.profile-form .primary-button {
+  justify-self: start;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table th {
+  text-align: left;
+  color: #9ba7ae;
+  font-size: 9px;
+  padding: 11px 10px;
+  border-bottom: 1px solid #e8edf0;
+}
+
+.data-table td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #f0f2f3;
+  color: #526371;
+  font-size: 10px;
+  vertical-align: middle;
+}
+
+.data-table td strong,
+.data-table td small {
+  display: block;
+}
+
+.data-table td strong {
+  color: #233443;
+}
+
+.data-table td small {
+  margin-top: 3px;
+  color: #9ba7ae;
+}
+
+.row-actions {
+  white-space: nowrap;
+}
+
+.storage-warning {
+  padding: 10px 13px;
+  border-radius: 7px;
+  background: #fff5e6;
+  color: #9a6d25;
+  font-size: 12px;
+}
+
+@media (max-width: 760px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-toolbar {
+    align-items: flex-start;
+  }
+}

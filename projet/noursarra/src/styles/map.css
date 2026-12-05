@@ -1,0 +1,11 @@
+.map-message {
+  margin: 0;
+  padding: 10px 18px;
+  color: #a64b4b;
+  background: #fff3f3;
+  font-size: 12px;
+}
+
+.map:empty {
+  min-height: 430px;
+}

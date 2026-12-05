@@ -1,0 +1,17 @@
+.admin-users .section-toolbar {
+  margin-bottom: 15px;
+}
+
+.section-toolbar p {
+  margin: 5px 0 0;
+  color: #91a0a9;
+  font-size: 11px;
+}
+
+.user-form {
+  margin-top: 16px;
+}
+
+.dashboard-subheading {
+  margin-top: 28px;
+}
