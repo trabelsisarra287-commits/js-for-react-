@@ -2,6 +2,10 @@
 
 Application de démonstration React pour consulter et gérer des bornes de recharge en Tunisie.
 
+## Démo en ligne
+
+https://trabelsisarra287-commits.github.io/js-for-react-/
+
 ## Lancer localement
 
 ```bash
